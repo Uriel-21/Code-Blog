@@ -1,0 +1,12 @@
+body {
+    font-family: 'Overpass', sans-serif;
+}
+.font-mono {
+    font-family: 'Overpass Mono', monospace;
+}
+.modal {
+    display: none;
+}
+.modal.active {
+    display: flex;
+}
